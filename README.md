@@ -1,6 +1,6 @@
 ## 我是King0420 👑 <img src="https://komarev.com/ghpvc/?username=King0420" align=right>
 
-- 🐧 身份：内蒙古大学计算机学院（软件学院）软件工程本科学生👨‍🎓   <img src="https://github.com/user-attachments/assets/4efc327e-5caf-456e-b575-00b9f05c5f5a" width="30%" align=right>
+- 🐧 身份：内蒙古大学计算机学院（软件学院）软件工程本科学生👨‍🎓   <img src="https://github.com/user-attachments/assets/4efc327e-5caf-456e-b575-00b9f05c5f5a" width="40%" align=right>
 - 👨‍💻 介绍：不从事程序员，只为探索GitHub有趣的项目❤️    
 - 🏡 作品：[Docsify笔记网站](https://docsify-f1m.pages.dev/#/) 📔
 - 😺 媒体：微信公众号：半秒灵感
